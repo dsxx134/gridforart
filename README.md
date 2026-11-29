@@ -58,3 +58,7 @@ Given a target physical surface of width $W$ and height $H$ (in `cm`, `in`, `m`,
 ## License
 
 Documentation and formulas in this repository are released under the MIT License.
+
+---
+
+[![NoLogin Verified](https://nologin.tools/badges/flat.svg)](https://nologin.tools/badge/gridforart-com "Verified by NoLoginTools.org")
